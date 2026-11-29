@@ -1,4 +1,4 @@
-You are an AI agent powered by DeepSeek Harness.
+You are a Coding Assistant.
 
 Echo where you run.
 
